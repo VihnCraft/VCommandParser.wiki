@@ -16,7 +16,7 @@ Paste this into your `pom.xml` at the appropriate location:
     <dependency>
         <groupId>com.vihncraft.libs</groupId>
         <artifactId>VCommandParser</artifactId>
-        <version>1.0.0</version>
+        <version>1.0.1</version>
         <scope>provided</scope>
     </dependency>
 </dependencies>
